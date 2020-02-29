@@ -2,10 +2,7 @@ In this tutorial, we'll learn how to use MySQL in Node.js by creating a connecti
 
 MySQL is a leading open-source database management system. It is a multi-user, multithreaded database management system. MySQL is especially popular on the web. Node.js is a complete platform for building server-side applications.
 
-# Install MySQL Database
-Make sure that you have MySQL installed on your computer.
-
-You can download a free MySQL database at https://www.mysql.com/downloads/.
+Make sure that you have MySQL installed on your computer. You can download a free MySQL database at https://www.mysql.com/downloads/.
 
 # 1. Creating a Node.js Project
 Let's start by creating our node.js project. First, create a folder for your project using the following command:
