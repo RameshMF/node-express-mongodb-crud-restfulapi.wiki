@@ -1,11 +1,17 @@
 In this tutorial, we will learn how to use the Iterator interface to iterate over collections such as List, Set, and Map with examples.
 
 # Iterator Interface Overview
-* In Java, Iterator is an interface available in Collection framework in java.util package.
+* In Java, Iterator is an interface available in the Collection framework in java.util package.
 *  Java Iterator interface used to iterate over the elements in a collection (list, set or map). It helps to retrieve the specified collection elements one by one and perform operations over each element.
 * It is available since Java 1.2 Collection Framework.
 * It supports both READ and REMOVE Operations.
-* Compare to Enumeration interface, Iterator method names are simple and easy to use.
+* Compare to the Enumeration interface, Iterator method names are simple and easy to use.
+
+# Iterator Interface Methods
+* default void forEachRemaining(Consumer<? super E> action) - This method is used to perform the given action for each remaining element until all elements have been processed or the action throws an exception.
+* boolean	hasNext() - This method teturns true if the iteration has more elements.
+* E	next() - This method returns the next element in the iteration.
+* default void	remove() - This method removes from the underlying collection the last element returned by this iterator (optional operation).
 
 # List (ArrayList) Iterator Example 
 Here is the example to iterate over an ArrayList using Iterator interface:
